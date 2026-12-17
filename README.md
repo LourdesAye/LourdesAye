@@ -6,11 +6,9 @@ Ingeniera en Sistemas de Información (UTN FRBA). Trabajo con Python y bases de 
 
 ## Proyectos
 
-**[chatbot_en_discord](https://github.com/LourdesAye/chatbot_en_discord)**
-Bot de Discord que responde consultas de alumnos de Diseño de Sistemas reutilizando respuestas previas. Busca preguntas similares con ChromaDB, guarda los datos en PostgreSQL y genera la respuesta con un modelo local (Ollama). Empezó en mi Práctica Profesional Supervisada en DISILAB (UTN FRBA) y lo sigo desarrollando por mi cuenta. El repositorio usa solo datos ficticios.
+**[chatbot_en_discord](https://github.com/LourdesAye/chatbot_en_discord)** — Bot de Discord que responde consultas de alumnos de Diseño de Sistemas reutilizando respuestas previas. Busca preguntas similares con ChromaDB, guarda los datos en PostgreSQL y genera la respuesta con un modelo local (Ollama). Empezó en mi Práctica Profesional Supervisada en DISILAB (UTN FRBA) y lo sigo desarrollando por mi cuenta. El repositorio usa solo datos ficticios.
 
-**[Gestion_de_Inventario_en_Python](https://github.com/LourdesAye/Gestion_de_Inventario_en_Python)**
-Aplicación de consola para gestionar un inventario, con validación de entradas e informes de pruebas manuales. Fue mi primer proyecto en Python y lo retomé para revisarlo y documentarlo.
+**[Gestion_de_Inventario_en_Python](https://github.com/LourdesAye/Gestion_de_Inventario_en_Python)** — Aplicación de consola para gestionar un inventario, con validación de entradas e informes de pruebas manuales. Fue mi primer proyecto en Python y lo retomé para revisarlo y documentarlo.
 
 ## Tecnologías
 
